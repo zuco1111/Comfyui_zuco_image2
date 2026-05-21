@@ -1,4 +1,4 @@
-# ComfyUI Zuco Image2
+# comfyui_zuco_image2
 
 ComfyUI custom nodes for calling OpenAI's `gpt-image-2` image model through the Zuco-compatible base URL:
 
