@@ -1,0 +1,3 @@
+# This custom node has no extra pip dependencies.
+# It uses ComfyUI's existing runtime packages: aiohttp, certifi, numpy, torch,
+# Pillow, typing_extensions, and comfy_api.
