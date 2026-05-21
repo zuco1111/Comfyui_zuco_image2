@@ -13,23 +13,6 @@ The plugin adds two nodes under `Zuco/Image`:
 
 Both nodes ask for an `API Key` input at run time. The key is only sent as an HTTP Bearer token and is not written to disk by this plugin.
 
-## Install
-
-Clone or copy this folder into ComfyUI's `custom_nodes` directory, then restart ComfyUI:
-
-```bash
-cd /Users/simplemin/ComfyUI/custom_nodes
-git clone <this-repo-or-folder> zuco_image2
-```
-
-If you are developing from the current folder, a symlink is fine too:
-
-```bash
-ln -s /Users/simplemin/Desktop/CodeX/zuco_image2 /Users/simplemin/ComfyUI/custom_nodes/zuco_image2
-```
-
-No extra pip packages are required beyond ComfyUI's normal runtime dependencies.
-
 ## Inputs
 
 Common inputs:
